@@ -1,0 +1,6 @@
+PyQt6
+openwakeword
+onnxruntime
+faster-whisper
+sounddevice
+numpy
